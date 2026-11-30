@@ -1,0 +1,2073 @@
+@charset "UTF-8";
+
+/* Pretendard 폰트 */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+
+
+/* ==============================
+기본 초기화
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: 'Pretendard', sans-serif;
+    background-color: #fdfdfd;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul, ol, li {
+    list-style: none;
+}
+
+img {
+    display: block;
+}
+
+button {
+    border: none;
+    background: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ==============================
+전체 레이아웃
+============================== */
+
+.wrap {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ==============================
+메인 영역
+============================== */
+
+.main {
+    width: 100%;
+    min-height: 890px;
+    flex: 1;
+    padding: 80px 20px 90px;
+}
+
+
+/* ==============================
+상단 인사말
+============================== */
+
+.main-title {
+    font-size: 88px;
+    font-weight: 200;
+    line-height: 1.2;
+    letter-spacing: -4px;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+
+/* ==============================
+메뉴 카드 레이아웃
+============================== */
+
+.card-grid {
+    width: 100%;
+    max-width: 1260px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 237fr 237fr 364fr 362fr;
+    grid-template-rows: 237px 275px;
+
+    gap: 20px;
+}
+
+
+/* ==============================
+카드 공통 스타일
+============================== */
+
+.card {
+    position: relative;
+    display: block;
+
+    padding: 30px;
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.card-text p {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+/* 카드 화살표 호버 애니메이션 */
+.card .arrow {
+    transition: translate 0.3s ease;
+}
+
+.card:hover .arrow {
+    translate: 5px 0;
+}
+
+
+/* ==============================
+화살표 공통 스타일
+============================== */
+
+.arrow {
+    position: absolute;
+
+    width: 24px;
+    height: 24px;
+
+    object-fit: contain;
+
+    right: 25px;
+    bottom: 37px;
+}
+
+
+/* ==============================
+ABOUT ME 카드
+============================== */
+
+.about {
+    grid-column: 1 / 4;
+    grid-row: 1 / 2;
+
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.english-name {
+    font-size: 24px;
+    font-weight: 200;
+    margin-bottom: 10px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.about-label {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+
+    font-size: 24px;
+    font-weight: 200;
+}
+
+.about .arrow {
+    width: 30px;
+    height: 30px;
+
+    right: 30px;
+    top: 50%;
+    bottom: auto;
+
+    transform: translateY(-50%);
+}
+
+
+/* ==============================
+PROFILE 카드
+============================== */
+
+.profile {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+
+    background-color: #fdfdfd;
+    border: 1px solid #dddddd;
+}
+
+
+/* ==============================
+CAREER 카드
+============================== */
+
+.career {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+
+    background-color: #fdfdfd;
+    border: 1px solid #dddddd;
+}
+
+
+/* ==============================
+CERTIFICATIONS 카드
+============================== */
+
+.certifications {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+
+    background-color: #fdfdfd;
+    border: 1px solid #dddddd;
+}
+
+.certifications .card-text h2 {
+    font-size: 30px;
+}
+
+/* 스킬 아이콘 */
+
+.skill-icons {
+    position: absolute;
+
+    left: 25px;
+    bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.skill-icons img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+
+/* ==============================
+PORTFOLIO 카드
+============================== */
+
+.portfolio {
+    grid-column: 4 / 5;
+    grid-row: 1 / 3;
+
+    background-color: #BD4978;
+    color: #ffffff;
+
+    padding: 30px;
+}
+
+.portfolio .arrow {
+    width: 30px;
+    height: 30px;
+    top: 60px;
+    right: 25px;
+    bottom: auto;
+    transform: translateY(-50%);
+}
+
+.portfolio-img {
+    position: absolute;
+
+    width: 90%;
+    height: auto;
+
+    left: 50%;
+    bottom: 20px;
+
+    transform: translateX(-50%);
+}
+
+
+/* ==============================
+푸터 영역
+============================== */
+
+.footer {
+    width: 100%;
+    min-height: 170px;
+
+    background-color: #333333;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+}
+
+.footer-inner {
+    width: 100%;
+    max-width: 1360px;
+
+    margin: 0 auto;
+    padding: 30px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-name {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-info span {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer-info p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* 어바웃 */
+
+/* ========================================
+   ABOUT ME 페이지
+======================================== */
+
+.about-page {
+    background-color: #333333;
+}
+
+.about-container {
+    width: calc(100% - 40px);
+    max-width: 1264px;
+    margin: 0 auto;
+    padding: 80px 0 140px;
+}
+
+
+/* ==============================
+   상단 타이틀
+============================== */
+
+.about-title {
+    font-size: 60px;
+    font-weight: 300;
+    line-height: 1.3;
+    letter-spacing: -1.5px;
+
+    color: #fdfdfd;
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+
+/* ==============================
+   프로필 카드
+============================== */
+
+.about-profile {
+    width: 100%;
+    background-color: #fdfdfd;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    margin-bottom: 40px;
+}
+
+.about-profile-inner {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    padding: 36px 30px 40px;
+}
+
+
+/* 증명사진 */
+
+.about-photo {
+    width: 250px;
+    height: 336px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #cccccc;
+    overflow: hidden;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* 프로필 정보 */
+
+.about-profile-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* 기본 인적사항 */
+
+.about-personal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    margin-bottom: 60px;
+
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.personal-name {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.personal-name strong {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.about-personal span {
+    color: #999999;
+}
+
+.personal-email {
+    color: #999999;
+}
+
+
+/* 학력, 경력, 자격증 */
+
+.about-details {
+    display: grid;
+
+    grid-template-columns: 1fr 1.35fr 1fr;
+    gap: 30px;
+}
+
+.about-detail h2 {
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.about-detail li {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.65;
+}
+
+.about-detail li span {
+    color: #999999;
+    margin-left: 5px;
+}
+
+
+/* ==============================
+해시태그 영역
+============================== */
+
+.about-hashtags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 28px 55px;
+
+    background-color: #111111;
+    color: #fdfdfd;
+
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+/* ==============================
+자기소개 콘텐츠 카드
+============================== */
+
+.about-section {
+    width: 100%;
+
+    padding: 60px 80px 70px;
+
+    background-color: #fdfdfd;
+    border-radius: 20px;
+
+    margin-bottom: 40px;
+}
+
+
+/* 분홍색 소제목 */
+
+.about-section-title {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background-color: #BD4978;
+    color: #ffffff;
+
+    border-radius: 50px;
+
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    margin-bottom: 40px;
+}
+
+
+/* 자기소개 본문 */
+
+.about-description {
+    font-size: 24px;
+    font-weight: 600;
+
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+
+    color: #111111;
+
+    word-break: keep-all;
+}
+
+.about-description p {
+    margin-bottom: 26px;
+}
+
+.about-description p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+메인으로 돌아가기 버튼
+============================== */
+
+.about-back {
+    display: flex;
+    justify-content: center;
+}
+
+.about-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 20px 40px;
+
+    background-color: #111111;
+    color: #fdfdfd;
+
+    border-radius: 50px;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.about-back-btn img {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+
+    transition: translate 0.3s ease;
+}
+
+.about-back-btn:hover img {
+    translate: 5px 0;
+}
+
+
+/* 프로필 */
+
+/* ========================================
+   서브 페이지 공통 레이아웃
+======================================== */
+
+.sub-layout {
+    width: 100%;
+    max-width: 1920px;
+
+    margin: 0 auto;
+    padding: 50px 105px 50px 74px;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 67px;
+}
+
+
+/* ==============================
+   공통 사이드바
+============================== */
+
+.sidebar {
+    width: 320px;
+    height: 885px;
+
+    flex-shrink: 0;
+
+    background-color: #333333;
+    color: #fdfdfd;
+
+    border-radius: 20px;
+
+    padding: 42px 27px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* 사이드바 상단 이름 */
+
+.sidebar-header {
+    padding: 0 23px;
+}
+
+.sidebar-header h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.sidebar-header p {
+    font-size: 20px;
+    font-weight: 300;
+
+    margin-top: 6px;
+}
+
+
+/* ==============================
+   사이드바 메뉴
+============================== */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    margin-top: 65px;
+}
+
+.sidebar-menu a {
+    width: 100%;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 0 24px;
+
+    border-radius: 15px;
+
+    font-size: 24px;
+    font-weight: 500;
+
+    transition: background-color 0.3s ease;
+}
+
+.sidebar-menu a img {
+    width: 32px;
+    height: 36px;
+
+    object-fit: contain;
+
+    filter: brightness(0) invert(1);
+}
+
+
+/* 현재 선택된 메뉴 */
+
+.sidebar-menu a.active {
+    background-color: #BD4978;
+}
+
+
+/* 메뉴 호버 효과 */
+
+.sidebar-menu a:hover {
+    background-color: #BD4978;
+}
+
+
+/* ==============================
+   사이드바 하단 연락처
+============================== */
+
+.sidebar-contact {
+    width: 100%;
+
+    margin-top: auto;
+    padding: 18px;
+
+    border: 1px solid #999999;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.sidebar-contact-item img {
+    width: 26px;
+    height: 26px;
+
+    object-fit: contain;
+
+    filter: brightness(0) invert(1);
+}
+
+.sidebar-contact-item span {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+/* ==============================
+   서브 페이지 공통 콘텐츠
+============================== */
+
+.sub-content {
+    flex: 1;
+    min-width: 0;
+
+    padding-top: 40px;
+}
+
+
+/* 서브 페이지 제목 */
+
+.sub-title {
+    margin-bottom: 60px;
+}
+
+.sub-title p {
+    font-size: 32px;
+    font-weight: 500;
+
+    color: #BD4978;
+
+    margin-bottom: 10px;
+}
+
+.sub-title h1 {
+    font-size: 60px;
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: #111111;
+}
+
+
+/* ========================================
+   PROFILE 인적사항 페이지
+======================================== */
+
+.profile-page {
+    background-color: #fdfdfd;
+}
+
+
+/* 인적사항 전체 레이아웃 */
+
+.profile-content {
+    display: grid;
+
+    grid-template-columns: 324px minmax(0, 1fr) 398px;
+
+    gap: 50px;
+    align-items: start;
+}
+
+
+/* ==============================
+   증명사진
+============================== */
+
+.profile-photo {
+    width: 324px;
+    height: 432px;
+
+    border: 1px solid #bbbbbb;
+
+    overflow: hidden;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* ==============================
+   개인정보
+============================== */
+
+.profile-personal {
+    min-width: 0;
+}
+
+.profile-name {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+.profile-name h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.profile-name span {
+    font-size: 24px;
+    font-weight: 500;
+
+    color: #999999;
+}
+
+
+/* 개인정보 카드 목록 */
+
+.profile-info-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+/* 개인정보 개별 카드 */
+
+.profile-info-item {
+    width: 100%;
+    min-height: 83px;
+
+    background-color: #eeeeee;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+    padding: 20px 30px;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+.profile-info-item img {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    object-fit: contain;
+
+    filter: brightness(0);
+}
+
+.profile-divider {
+    font-weight: 400;
+}
+
+
+/* ==============================
+   학력 및 병역사항
+============================== */
+
+.profile-history {
+    min-height: 440px;
+
+    border-left: 1px solid #dddddd;
+
+    padding-left: 48px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 48px;
+}
+
+.profile-history-group h2 {
+    font-size: 36px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* 학력 및 병역사항 카드 */
+
+.profile-history-box {
+    width: 100%;
+
+    background-color: #eeeeee;
+    border-radius: 20px;
+
+    padding: 22px 28px;
+}
+
+.profile-history-box h3 {
+    font-size: 24px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.profile-history-box p {
+    font-size: 20px;
+    font-weight: 500;
+
+    color: #999999;
+}
+
+
+/* ==============================
+   하단 소개 문구
+============================== */
+
+.profile-message {
+    width: 100%;
+    min-height: 112px;
+
+    margin-top: 72px;
+
+    background-color: #F8ECF0;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.profile-message p {
+    font-size: 32px;
+    font-weight: 500;
+
+    text-align: center;
+}
+
+/* 보유 자격증 스킬 */
+
+/* ========================================
+   CERTIFICATIONS 자격증 및 스킬 페이지
+======================================== */
+
+.certifications-page {
+    background-color: #fdfdfd;
+}
+
+
+/* 자격증 페이지 전체 레이아웃 */
+
+.certifications-page .sub-layout {
+    padding-right: 66px;
+}
+
+.certifications-page .sub-title {
+    margin-bottom: 42px;
+}
+
+
+/* ==============================
+   전체 카드 배치
+============================== */
+
+.cert-grid {
+    display: grid;
+
+    grid-template-columns: 669px 694px;
+    grid-template-rows: 397px 257px;
+
+    gap: 30px;
+}
+
+
+/* ==============================
+   카드 공통 스타일
+============================== */
+
+.cert-box {
+    background-color: #fdfdfd;
+
+    border: 1px solid #999999;
+    border-radius: 20px;
+
+    padding: 36px;
+}
+
+.cert-box h2 {
+    font-size: 36px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* ==============================
+   보유 자격증 카드
+============================== */
+
+.cert-license {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* 보유 자격증 제목 */
+
+.cert-heading {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.cert-heading span {
+    font-size: 24px;
+    font-weight: 500;
+
+    color: #999999;
+}
+
+
+/* 자격증 목록 */
+
+.cert-list {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.cert-list li {
+    display: grid;
+
+    grid-template-columns: 100px 1fr 190px;
+
+    align-items: center;
+    gap: 14px;
+}
+
+
+/* 자격증 취득일 */
+
+.cert-date {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+/* 자격증 이름 */
+
+.cert-list strong {
+    font-size: 24px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* 자격증 발급기관 */
+
+.cert-company {
+    font-size: 20px;
+    font-weight: 500;
+
+    color: #999999;
+    letter-spacing: -0.5px;
+}
+
+
+/* ==============================
+   주요 스킬 카드
+============================== */
+
+.cert-skills {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+
+    padding: 36px 27px;
+}
+
+.cert-skills h2 {
+    padding-left: 10px;
+}
+
+
+/* 스킬 목록 */
+
+.cert-skill-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 36px;
+
+    margin-top: 28px;
+}
+
+
+/* 스킬 개별 행 */
+
+.cert-skill-row {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* 디자인, 마케팅, 퍼블리싱 라벨 */
+
+.cert-skill-label {
+    width: 140px;
+    height: 59px;
+
+    flex-shrink: 0;
+
+    background-color: #F8ECF0;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    font-weight: 500;
+}
+
+
+/* 스킬 아이콘 */
+
+.cert-skill-icons {
+    width: 177px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 4px;
+}
+
+.cert-skill-icons img {
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+}
+
+
+/* 스킬 설명 */
+
+.cert-skill-description {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 42px;
+
+    border-left: 1px solid #dddddd;
+    padding-left: 18px;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   교육 이수 카드
+============================== */
+
+.cert-education {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+
+    padding: 32px 27px 27px;
+}
+
+
+/* 교육 이수 상단 */
+
+.cert-education-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-left: 10px;
+}
+
+
+/* 교육 과정 라벨 */
+
+.cert-education-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 20px;
+
+    background-color: #111111;
+    color: #fdfdfd;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* 교육 이수 콘텐츠 */
+
+.cert-education-content {
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    margin-top: 22px;
+}
+
+
+/* 교육 이수 메달 */
+
+.cert-education-icon {
+    width: 138px;
+    height: 132px;
+
+    flex-shrink: 0;
+
+    background-color: #F8ECF0;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cert-education-icon img {
+    width: 110px;
+    height: 110px;
+
+    object-fit: contain;
+}
+
+
+/* 교육 정보 */
+
+.cert-education-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* 교육 과정명 */
+
+.cert-education-info h3 {
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #BD4978;
+
+    letter-spacing: -0.6px;
+
+    margin-bottom: 15px;
+}
+
+
+/* 교육 과정 설명 */
+
+.cert-education-description {
+    font-size: 16px;
+    font-weight: 500;
+
+    letter-spacing: -0.4px;
+
+    margin-bottom: 15px;
+}
+
+
+/* 교육 기간 및 교육기관 */
+
+.cert-education-period {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    color: #999999;
+}
+
+.cert-education-period span:last-child {
+    border-left: 1px solid #dddddd;
+    padding-left: 20px;
+}
+
+/* 커리어 */
+
+/* ========================================
+   CAREER 경력 페이지
+======================================== */
+
+.career-page {
+    background-color: #fdfdfd;
+}
+
+.career-page .sub-layout {
+    padding-right: 90px;
+}
+
+.career-page .sub-content {
+    padding-top: 0;
+}
+
+
+/* ==============================
+   경력 전체 레이아웃
+============================== */
+
+.career-grid {
+    display: grid;
+
+    grid-template-columns: 640px 604px;
+
+    gap: 124px;
+}
+
+.career-left {
+    padding-top: 40px;
+}
+
+
+/* ==============================
+   페이지 제목
+============================== */
+
+.career-title {
+    margin-bottom: 40px;
+}
+
+.career-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* ==============================
+   교육 및 직장 범례
+============================== */
+
+.career-legend {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+    padding: 10px;
+
+    background-color: #eeeeee;
+    border-radius: 50px;
+}
+
+.career-legend-item {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* 교육 및 직장 원형 */
+
+.career-dot {
+    display: block;
+
+    width: 19px;
+    height: 19px;
+
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.career-dot.education {
+    border: 4px solid #BD4978;
+}
+
+.career-dot.work {
+    background-color: #BD4978;
+}
+
+
+/* ==============================
+   경력 요약 카드
+============================== */
+
+.career-summary {
+    width: 640px;
+    height: 207px;
+
+    background-color: #F8ECF0;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+.career-summary-item {
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+
+    text-align: center;
+}
+
+
+/* 요약 카드 가운데 구분선 */
+
+.career-summary-item:first-child::after {
+    content: "";
+
+    position: absolute;
+
+    top: 3px;
+    right: 0;
+    bottom: 10px;
+
+    width: 3px;
+
+    background-color: #ffffff;
+}
+
+
+/* 가방 및 메달 이미지 */
+
+.career-summary-item img {
+    width: 105px;
+    height: 105px;
+
+    object-fit: contain;
+}
+
+.career-summary-item h2 {
+    font-size: 16px;
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+.career-summary-item strong {
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #BD4978;
+}
+
+
+/* ==============================
+   경력 타임라인 공통
+============================== */
+
+.career-timeline {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 60px;
+}
+
+
+/* 왼쪽 타임라인 */
+
+.career-timeline-left {
+    margin-top: 60px;
+
+    padding-left: 74px;
+    padding-bottom: 35px;
+}
+
+
+/* 오른쪽 타임라인 */
+
+.career-timeline-right {
+    margin-top: 20px;
+
+    padding-top: 40px;
+    padding-left: 38px;
+    padding-bottom: 10px;
+}
+
+
+/* 타임라인 세로 선 */
+
+.career-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    width: 2px;
+
+    background-color: #F8ECF0;
+}
+
+.career-timeline-left::before {
+    left: 36px;
+}
+
+.career-timeline-right::before {
+    left: 0;
+}
+
+
+/* ==============================
+   경력 카드 공통
+============================== */
+
+.career-card {
+    position: relative;
+
+    width: 566px;
+    min-height: 150px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 32px;
+
+    padding: 20px 32px;
+
+    background-color: #ffffff;
+    border-radius: 20px;
+
+    box-shadow: 0 4px 7px 0 rgba(0, 0, 0, 0.25);
+
+    box-sizing: border-box;
+}
+
+
+/* 타임라인 원형 */
+
+.career-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -37px;
+
+    width: 19px;
+    height: 19px;
+
+    background-color: #BD4978;
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    box-sizing: border-box;
+}
+
+
+/* 교육 카드 원형 */
+
+.career-education::before {
+    background-color: #fdfdfd;
+
+    border: 4px solid #BD4978;
+}
+
+
+/* ==============================
+   경력 기간
+============================== */
+
+.career-period {
+    width: 115px;
+    min-height: 103px;
+
+    flex-shrink: 0;
+
+    border-right: 1px solid #dddddd;
+
+    padding-right: 20px;
+
+    box-sizing: border-box;
+}
+
+.career-period p {
+    font-size: 16px;
+    font-weight: 500;
+
+    line-height: 1.3;
+}
+
+.career-period span {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 16px;
+    font-weight: 400;
+
+    color: #999999;
+}
+
+
+/* ==============================
+   경력 상세 내용
+============================== */
+
+.career-detail {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* 회사명 및 직무 */
+
+.career-card-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 4px 12px;
+
+    margin-bottom: 12px;
+}
+
+.career-card-heading h3 {
+    font-size: 16px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+}
+
+.career-card-heading span {
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #BD4978;
+}
+
+
+/* 주요 업무 및 교육 내용 */
+
+.career-detail ul {
+    padding-left: 20px;
+}
+
+.career-detail li {
+    list-style: disc;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    margin-bottom: 6px;
+}
+
+.career-detail li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* 교육 카드 내부 간격 */
+
+.career-education {
+    gap: 30px;
+}
+
+.career-education .career-card-heading {
+    gap: 4px 10px;
+}
+
+.career-education .career-card-heading h3 {
+    font-size: 16px;
+    letter-spacing: -0.8px;
+}
+
+.career-education .career-card-heading span {
+    font-size: 13px;
+}
+
+/* 포트폴리오 */
+
+/* ========================================
+   PORTFOLIO 포트폴리오 페이지
+======================================== */
+
+.portfolio-page {
+    background-color: #fdfdfd;
+}
+
+.portfolio-page .sub-layout {
+    padding-right: 97px;
+}
+
+.portfolio-page .sub-title {
+    margin-bottom: 52px;
+}
+
+
+/* ==============================
+   포트폴리오 전체 레이아웃
+============================== */
+
+.portfolio-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 434px);
+
+    gap: 30px;
+}
+
+.project-item {
+    width: 434px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ==============================
+   포트폴리오 카드
+============================== */
+
+.project-card {
+    width: 434px;
+    height: 535px;
+
+    background-color: #ffffff;
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 7px 0 rgba(0, 0, 0, 0.25);
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   프로젝트 썸네일
+============================== */
+
+.project-thumbnail {
+    width: 434px;
+    height: 243px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+.project-thumbnail img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* 썸네일 호버 효과 */
+
+.project-thumbnail:hover img {
+    transform: scale(1.05);
+}
+
+
+/* ==============================
+   카드 내부 콘텐츠
+============================== */
+
+.project-content {
+    flex: 1;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px 22px 25px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   카테고리 태그
+============================== */
+
+.project-tags {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.project-tags span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 40px;
+    padding: 0 15px;
+
+    background-color: #eeeeee;
+    border-radius: 20px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   프로젝트 소개
+============================== */
+
+.project-description {
+    margin-top: 20px;
+
+    padding: 0 10px;
+}
+
+.project-description h2 {
+    font-size: 24px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+}
+
+.project-description p {
+    font-size: 20px;
+    font-weight: 400;
+
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+
+    color: #333333;
+}
+
+
+/* ==============================
+   프로젝트 하단 링크
+============================== */
+
+.project-links {
+    margin-top: auto;
+
+    padding-top: 16px;
+
+    border-top: 1px solid #dddddd;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+}
+
+
+/* 개별 링크 */
+
+.project-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 45px;
+
+    font-size: 20px;
+    font-weight: 400;
+
+    color: #111111;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+
+/* 피그마 및 깃허브 아이콘 */
+
+.project-link-icon {
+    width: 32px;
+    height: 32px;
+
+    object-fit: contain;
+}
+
+
+/* 외부 링크 화살표 */
+
+.project-link-arrow {
+    width: 16px;
+    height: 16px;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* 링크 가운데 구분선 */
+
+.project-link-divider {
+    width: 1px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    background-color: #dddddd;
+}
+
+
+/* 프로젝트 링크 호버 효과 */
+
+.project-link:hover {
+    color: #BD4978;
+}
+
+.project-link:hover .project-link-arrow {
+    transform: translate(3px, -3px);
+}
+
+
+/* ==============================
+   PDF 다운로드
+============================== */
+
+.project-download {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 25px;
+
+    font-size: 20px;
+    font-weight: 400;
+
+    color: #111111;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.project-download img {
+    width: 24px;
+    height: 24px;
+
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* PDF 다운로드 호버 효과 */
+
+.project-download:hover {
+    color: #BD4978;
+}
+
+.project-download:hover img {
+    transform: translateY(3px);
+}
